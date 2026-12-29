@@ -17,7 +17,8 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "tsc -p tsconfig.json && node --test test/*.test.js"
+    "test": "tsc -p tsconfig.json && node --test test/*.test.js",
+    "prepublishOnly": "npm test"
   },
   "devDependencies": {
     "@types/node": "^26.1.2",

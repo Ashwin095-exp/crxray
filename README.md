@@ -96,6 +96,10 @@ npm test        # builds, then runs 26 tests (Node 22+)
 
 The tests cover the tokenizer (comments, strings, regex literals, template literals), the zip and CRX readers, every rule against fixture extensions in `test/fixtures`, false-positive checks against patterns taken from real library bundles (pdf.js, React, core-js), and the CLI.
 
+## Contributing
+
+New detection rules are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to write one, and the [good first issues](https://github.com/jaydonchua8/crxray/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are a good place to start.
+
 ## License
 
 MIT
